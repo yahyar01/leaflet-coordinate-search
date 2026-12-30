@@ -11,7 +11,7 @@ projected system that [proj4js](https://github.com/proj4js/proj4js) supports.
 
 ## Demo
 
-After enabling GitHub Pages on the `main` branch:
+a simple demo :
 <https://yahyar01.github.io/leaflet-coordinate-search/demo/>
 
 ## Install
