@@ -1,0 +1,42 @@
+.leaflet-coordinate-search { position: relative; }
+
+.leaflet-coordinate-search-toggle {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	border: 0;
+	border-radius: 2px;
+	background: #fff;
+	color: #333;
+	cursor: pointer;
+}
+.leaflet-touch .leaflet-coordinate-search-toggle { width: 30px; height: 30px; }
+.leaflet-coordinate-search-toggle:hover { background: #f4f4f4; }
+
+.leaflet-coordinate-search-form {
+	position: absolute;
+	top: 0;
+	width: 200px;
+	padding: 8px;
+	border-radius: 4px;
+	background: #fff;
+	box-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+}
+.leaflet-coordinate-search-form[hidden] { display: none; }
+.leaflet-right .leaflet-coordinate-search-form { right: 40px; }
+.leaflet-left .leaflet-coordinate-search-form { left: 40px; }
+.leaflet-bottom .leaflet-coordinate-search-form { top: auto; bottom: 0; }
+
+.leaflet-coordinate-search-form > * {
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0 0 6px;
+	padding: 5px;
+	font: inherit;
+}
+.leaflet-coordinate-search-form > :last-child { margin-bottom: 0; }
+.leaflet-coordinate-search-submit { cursor: pointer; }
+.leaflet-coordinate-search-error { color: #b00020; }

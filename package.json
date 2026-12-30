@@ -1,0 +1,33 @@
+{
+  "name": "leaflet-coordinate-search",
+  "version": "0.1.0",
+  "description": "Leaflet control to search a location by WGS 84 or projected coordinates",
+  "type": "module",
+  "main": "dist/leaflet-coordinate-search.esm.js",
+  "module": "dist/leaflet-coordinate-search.esm.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./dist/leaflet-coordinate-search.esm.js" },
+    "./style.css": "./dist/leaflet-coordinate-search.css",
+    "./global": "./dist/leaflet-coordinate-search.js"
+  },
+  "files": ["src", "dist", "index.d.ts"],
+  "sideEffects": ["*.css", "./dist/leaflet-coordinate-search.js"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/run.mjs",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": ["leaflet", "leaflet-plugin", "coordinates", "proj4", "search", "gis"],
+  "author": "yahyar01",
+  "license": "MIT",
+  "peerDependencies": { "leaflet": "^1.9.0 || ^2.0.0-beta.1", "proj4": "^2.0.0" },
+  "peerDependenciesMeta": { "proj4": { "optional": true } },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "leaflet": "2.0.0-beta.6",
+    "leaflet-v1": "npm:leaflet@^1.9.4",
+    "proj4": "^2.20.0"
+  }
+}
